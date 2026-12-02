@@ -1,0 +1,17 @@
+
+{
+  "catalog_version": "1.0",
+  "game_version": "2.2",
+  "mods": [
+    {
+      "id": "example.mod",
+      "name": "Example Mod",
+      "author": "Example Author",
+      "version": "1.0.0",
+      "description": "Тестовая запись для каталога",
+      "supported_versions": ["2.2"],
+      "download_url": "",
+      "status": "demo"
+    }
+  ]
+}
