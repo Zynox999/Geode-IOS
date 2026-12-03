@@ -1,38 +1,48 @@
+# Geode-iOS — Development Roadmap
 
-# Geode-iOS — план разработки
+**Current milestone:** static web catalogue prototype and project foundation.
 
-Цель: создать независимый менеджер модификаций для Geometry Dash на iOS.
+> The web prototype is not a native iOS app and does not install, modify or load Geometry Dash mods.
 
-> Проект находится на ранней стадии разработки. Загрузчик модов пока не реализован.
+## Milestone 1 — Project foundation
+- [x] Define the independent project scope.
+- [x] Document architecture and iOS constraints.
+- [x] Define a JSON catalogue format.
+- [x] Add contribution and security guidance.
+- [ ] Select a project licence after reviewing ownership and third-party assets.
 
-## Этап 1. Исследование
-- [ ] Изучить архитектуру iOS.
-- [ ] Изучить открытые материалы проекта Geode.
-- [ ] Проверить лицензии и совместимость.
-- [ ] Изучить ограничения iOS.
+## Milestone 2 — Web catalogue
+- [x] Build a responsive home page.
+- [x] Load catalogue records from `data/mods.json`.
+- [x] Add search and category filters.
+- [x] Add compatibility filter and status labels.
+- [x] Add individual mod detail pages.
+- [x] Add browser-local favourites.
+- [x] Add a settings page to clear local favourites.
+- [x] Add PWA manifest and offline shell cache.
+- [ ] Test on a range of mobile browsers and screen sizes.
 
-## Этап 2. Проектирование
-- [ ] Спроектировать архитектуру загрузчика.
-- [ ] Разработать формат манифеста модов.
-- [ ] Спроектировать каталог модификаций.
-- [ ] Продумать проверку совместимости.
+## Milestone 3 — Repository quality
+- [x] Add catalogue JSON validation.
+- [x] Add GitHub Actions validation workflow.
+- [x] Add issue and pull-request templates.
+- [x] Add changelog and contribution guide.
+- [ ] Add automated HTML accessibility and link checks.
+- [ ] Add a documented release process.
 
-## Этап 3. Интерфейс
-- [ ] Создать главный экран.
-- [ ] Создать каталог модов.
-- [ ] Создать менеджер установленных модов.
-- [ ] Добавить настройки.
+## Milestone 4 — Catalogue data quality
+- [ ] Replace demonstration entries only with author-approved, traceable records.
+- [ ] Document data sources and update dates for every real entry.
+- [ ] Define a review process for compatibility claims.
+- [ ] Add screenshots only where redistribution permission is clear.
 
-## Этап 4. Прототип
-- [ ] Создать тестовое iOS-приложение.
-- [ ] Реализовать хранение списка модов.
-- [ ] Проверить работу тестовых модулей.
-- [ ] Изучить допустимые способы интеграции с игрой.
+## Milestone 5 — Native iOS feasibility research
+- [ ] Review current Apple platform and distribution requirements.
+- [ ] Review Geode and third-party project licences.
+- [ ] Determine whether a companion-only native app is useful.
+- [ ] Prototype a native catalogue interface when a Mac with Xcode is available.
+- [ ] Evaluate only supported and permission-based integration options.
 
-## Этап 5. Тестирование
-- [ ] Проверить работу на разных устройствах.
-- [ ] Проверить совместимость версий.
-- [ ] Подготовить документацию.
+## Release criteria
 
-## Текущий статус
-**Этап 1 — исследование.**
+A milestone is complete only when its features are tested, documented and accurately described. No feature should be labelled as a working loader or installer unless it genuinely exists and has been validated through permitted methods.

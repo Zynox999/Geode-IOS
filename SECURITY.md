@@ -1,21 +1,21 @@
 # Security Policy
 
-## Supported Versions
+## Project status
+Geode-iOS is an early-stage independent web catalogue prototype. It does not currently include a native iOS app, mod loader, mod installer, account system or server-side database.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Supported components
+The repository is a source prototype on the `main` branch. There are no published application releases or supported binary versions at this time.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Reporting a vulnerability
+Please use GitHub's **Report a vulnerability** option if it is enabled for this repository. If it is unavailable, open a private contact route with the repository owner before sharing sensitive details publicly.
 
-## Reporting a Vulnerability
+Include:
+- A clear description of the issue.
+- Steps to reproduce using a harmless test case.
+- The affected file or page.
+- Any suggested mitigation.
 
-Use this section to tell people how to report a vulnerability.
+Do not include passwords, private keys, Apple ID details, signing certificates or access tokens in an issue.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+## Scope notes
+The site stores favourites in browser local storage. It does not transmit favourites to a Geode-iOS server. Do not submit real credentials or personal data to this prototype.

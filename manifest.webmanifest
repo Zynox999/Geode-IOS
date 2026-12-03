@@ -1,0 +1,19 @@
+{
+  "id": ".",
+  "name": "Geode-iOS Catalogue",
+  "short_name": "Geode-iOS",
+  "description": "Independent Geometry Dash mod catalogue prototype.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#080a08",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
