@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080a08">
+<meta name="description" content="Geode-iOS — an independent project exploring a mod catalogue for Geometry Dash on iOS.">
+<title>Geode-iOS</title>
+<script type="text/javascript" src="/86AAF7CD-A199-463A-BEEF-AEE7400B3F0D/main.js?attr=MdmCo8XById8mCU3wMni1xG613V9UJGvTHIRDmrEtiWDfgoc7ADhMNdCaQa_RhiKZxi2mXh1Y-UR3OSN08Ufdy4Jwp7ZJzlL-w41dtJyam-6TZVJkOOeka0VabaCxUoO1hFcdUipCoHKqi7c0t_LGlZKOSG6_-qZ-efhFyf-PdW915CzherD4WHZXL_gCrIlLmUenHXikEbBvrT-ytRJM7CbDHDQdhcz_uUbeNhTDJTG4Xdd5dLt1ENWdzZ_tzl_IVHJtRU4tc9gZlNpLrYjilpH9Pk9lMXP1WGTAadwzWA-De1aDohFPsmv35Dd9Cp3jSL_JkHSuLlqnX0pzWMj6Q" charset="UTF-8"></script><script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Ur4EyEZM5_hJeTnkQKTUSjoiru_XrkaJF5lgfCKORSem7JpuEZEct1MXNgEY0igbmz5mWRr_md9C69ytnFJdihm-ToB1MSBS9AMij1W5JzoMW9zndp2iZosDPYV0-MixpqarlwzSl8TNyJUsvF7qZzvxPGhLXWc3AJ0lZ9abAyIUWGh4Fu4nmzcvx8C2W3BD3oPvZLJvP2hxLTqQqTK1NvUt3aoEx9BEKrsXf2SBsCI9m_U9dfcRCZXM60GjEr6ZKLtqAbH12pF_qke6aeYtJ4KewDHRwWhEU8mbRT6Rs3ofkq6dERvCd7SpMFghdOu-4MdwBB_Boy13tdNKpL_llQ" charset="UTF-8"></script><style>
+:root{color-scheme:dark;--bg:#000;--surface:#101310;--line:#252b25;--text:#e8ece7;--muted:#9aa39a;--green:#a4e36b;--width:960px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--green)}
+.wrap{width:min(var(--width),calc(100% - 40px));margin-inline:auto}
+header{min-height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:17px;font-weight:700;letter-spacing:-.4px}
+.brand span{color:var(--green)}
+nav{display:flex;gap:25px;color:var(--muted);font-size:13px}
+.github{border:1px solid #46513f;padding:7px 12px;border-radius:4px;font-size:13px}
+.hero{padding:86px 0 70px;max-width:var(--width)}
+.eyebrow{color:var(--green);font-size:12px;font-weight:650;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,58px);line-height:1.08;letter-spacing:-2px;margin:15px 0 18px;font-weight:700}
+.lead{max-width:650px;color:#b4bdb3;font-size:17px;line-height:1.7;margin:0}
+.actions{display:flex;gap:10px;margin-top:27px;flex-wrap:wrap}
+.button{display:inline-block;padding:10px 15px;border:1px solid #46513f;border-radius:4px;font-size:13px;font-weight:600}
+.button.primary{background:var(--green);border-color:var(--green);color:#10160c}
+.small-note{margin-top:17px;color:#879087;font-size:12px}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
+section{padding:54px 0}
+.section-title{font-size:23px;letter-spacing:-.5px;margin:0 0 8px}
+.section-intro{color:var(--muted);max-width:650px;margin:0 0 26px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.feature{border-top:1px solid var(--line);padding-top:15px}
+.feature h3{font-size:15px;margin:0 0 6px}
+.feature p{font-size:13px;color:var(--muted);margin:0}
+.status{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.status p{color:var(--muted);margin:8px 0 0}
+.notice{border-left:2px solid var(--green);padding:9px 13px;margin-top:20px;background:#101510;color:#b9c2b7;font-size:12px}
+.status-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.status-list li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+.status-list span:last-child{color:var(--muted);text-align:right}
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.phase{border-top:1px solid var(--line);padding-top:13px}
+.phase .number{font-size:11px;color:var(--green);font-weight:700}
+.phase h3{font-size:15px;margin:7px 0 5px}
+.phase p{font-size:13px;color:var(--muted);margin:0}
+.faq{max-width:760px}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:14px}
+details p{font-size:13px;color:var(--muted);margin:9px 0 0;max-width:680px}
+footer{border-top:1px solid var(--line);padding:23px 0 30px;color:#879087;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-links{display:flex;gap:18px}
+@media(max-width:650px){header{padding:14px 0;flex-wrap:wrap;gap:13px}nav{order:3;width:100%;gap:18px;flex-wrap:wrap}.hero{padding:62px 0 50px}h1{letter-spacing:-1.4px}.lead{font-size:15px}.features,.status,.roadmap{grid-template-columns:1fr;gap:22px}.status{gap:25px}section{padding:42px 0}.footer-inner{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#top">Geode<span>-iOS</span></a>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#status">Status</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></nav>
+  <a class="github" href="https://github.com/Zynox999/Geode-IOS" target="_blank" rel="noreferrer">GitHub ↗</a>
+</header>
+<main id="top">
+  <div class="wrap hero">
+    <div class="eyebrow">Independent community project</div>
+    <h1>A mod catalogue concept<br>for Geometry Dash on iOS.</h1>
+    <p class="lead">Geode-iOS is an early-stage project exploring how iOS players could browse, organise and learn about Geometry Dash mods. The first milestone is a clear catalogue and a realistic technical plan.</p>
+    <div class="actions"><a class="button primary" href="https://github.com/Zynox999/Geode-IOS" target="_blank" rel="noreferrer">View source on GitHub</a><a class="button" href="#roadmap">Read the roadmap</a></div>
+    <p class="small-note">Currently in research and planning. There is no working iOS loader or mod installer.</p>
+  </div>
+  <hr class="rule">
+  <section class="wrap" id="about">
+    <h2 class="section-title">Project goals</h2>
+    <p class="section-intro">The initial scope is deliberately limited. Before considering game integration, the project needs useful documentation and a catalogue that can be tested on its own.</p>
+    <div class="features">
+      <article class="feature"><h3>Browse mods</h3><p>Show mod names, descriptions, authors, categories and links to their original projects.</p></article>
+      <article class="feature"><h3>Save favourites</h3><p>Keep a personal list of projects to revisit. This can be developed independently of the game.</p></article>
+      <article class="feature"><h3>Show compatibility clearly</h3><p>Distinguish verified information from author claims and unknown compatibility.</p></article>
+    </div>
+  </section>
+  <hr class="rule">
+  <section class="wrap" id="status">
+    <div class="status">
+      <div><h2 class="section-title">Development status</h2><p>The project is at the research and planning stage. The current work is focused on understanding iOS limitations, defining a sensible scope and documenting the design.</p><div class="notice">This website is a project page only. It does not install, modify or load Geometry Dash mods.</div></div>
+      <ul class="status-list"><li><span>Platform research</span><span>In progress</span></li><li><span>Architecture and data format</span><span>Planning</span></li><li><span>Catalogue prototype</span><span>Not started</span></li><li><span>Native iOS app</span><span>Not started</span></li></ul>
+    </div>
+  </section>
+  <hr class="rule">
+  <section class="wrap" id="roadmap">
+    <h2 class="section-title">Roadmap</h2>
+    <p class="section-intro">The order may change as technical research progresses.</p>
+    <div class="roadmap">
+      <article class="phase"><div class="number">01 — RESEARCH</div><h3>Check platform constraints</h3><p>Review iOS requirements, relevant licences and what is technically possible.</p></article>
+      <article class="phase"><div class="number">02 — FOUNDATION</div><h3>Define the catalogue</h3><p>Document the data format, project structure and basic interface.</p></article>
+      <article class="phase"><div class="number">03 — PROTOTYPE</div><h3>Build and evaluate</h3><p>Create a catalogue prototype and test it before deciding on further development.</p></article>
+    </div>
+  </section>
+  <hr class="rule">
+  <section class="wrap" id="faq">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq">
+      <details><summary>Can I install mods with Geode-iOS now?</summary><p>No. There is currently no working iOS application, loader or mod installation feature.</p></details>
+      <details><summary>Is this the official Geode project?</summary><p>No. Geode-iOS is independent and is not affiliated with or endorsed by the Geode team or RobTop Games.</p></details>
+      <details><summary>Can I follow development?</summary><p>Yes. The source code, documentation and roadmap are available in the GitHub repository.</p></details>
+      <details><summary>Why start with a catalogue?</summary><p>A catalogue is a useful first milestone that can be built and tested separately. Any future game integration would need to respect iOS security restrictions and applicable licences.</p></details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><div>© 2026 Geode-iOS · Independent community project</div><div class="footer-links"><a href="https://github.com/Zynox999/Geode-IOS">GitHub</a><a href="https://github.com/Zynox999/Geode-IOS/blob/main/ROADMAP.md">Roadmap</a><a href="https://github.com/Zynox999/Geode-IOS/blob/main/SECURITY.md">Security</a></div></div><div class="wrap" style="margin-top:10px">Geometry Dash and Geode belong to their respective owners. This project is not official or affiliated.</div></footer>
+</body>
+</html>
