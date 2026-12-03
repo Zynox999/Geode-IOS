@@ -1,0 +1,128 @@
+{
+  "catalog_version": "1.1.0",
+  "game_version": "2.2",
+  "updated_at": "2026-12-03",
+  "notice": "All entries in this starter catalogue are demonstration records, not verified downloadable mods.",
+  "mods": [
+    {
+      "id": "clean-hud",
+      "name": "Clean HUD",
+      "author": "Geode-iOS Demo Team",
+      "version": "0.1.0-demo",
+      "category": "interface",
+      "description": "A demonstration concept for a clearer and less cluttered in-game interface. This entry is sample data for testing the catalogue UI.",
+      "game_versions": [
+        "2.2"
+      ],
+      "compatibility": "unknown",
+      "project_url": "https://github.com/Zynox999/Geode-IOS",
+      "download_url": "",
+      "status": "demo",
+      "tags": [
+        "interface",
+        "layout"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "practice-notes",
+      "name": "Practice Notes",
+      "author": "Geode-iOS Demo Team",
+      "version": "0.1.0-demo",
+      "category": "practice",
+      "description": "A mock-up of a tool for keeping notes about practice sessions and personal progress.",
+      "game_versions": [
+        "2.2"
+      ],
+      "compatibility": "unknown",
+      "project_url": "https://github.com/Zynox999/Geode-IOS",
+      "download_url": "",
+      "status": "demo",
+      "tags": [
+        "practice",
+        "notes"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "colour-preview",
+      "name": "Colour Preview",
+      "author": "Geode-iOS Demo Team",
+      "version": "0.1.0-demo",
+      "category": "visual",
+      "description": "A visual settings concept for previewing a custom colour palette.",
+      "game_versions": [
+        "2.2"
+      ],
+      "compatibility": "unknown",
+      "project_url": "https://github.com/Zynox999/Geode-IOS",
+      "download_url": "",
+      "status": "demo",
+      "tags": [
+        "visual",
+        "colours"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "session-tracker",
+      "name": "Session Tracker",
+      "author": "Geode-iOS Demo Team",
+      "version": "0.1.0-demo",
+      "category": "utility",
+      "description": "A concept for tracking play sessions and recording personal milestones.",
+      "game_versions": [
+        "2.2"
+      ],
+      "compatibility": "unknown",
+      "project_url": "https://github.com/Zynox999/Geode-IOS",
+      "download_url": "",
+      "status": "demo",
+      "tags": [
+        "utility",
+        "tracking"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "menu-layout",
+      "name": "Menu Layout",
+      "author": "Geode-iOS Demo Team",
+      "version": "0.1.0-demo",
+      "category": "interface",
+      "description": "An example layout concept for organising menu information.",
+      "game_versions": [
+        "2.2"
+      ],
+      "compatibility": "unknown",
+      "project_url": "https://github.com/Zynox999/Geode-IOS",
+      "download_url": "",
+      "status": "demo",
+      "tags": [
+        "interface",
+        "menu"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "level-journal",
+      "name": "Level Journal",
+      "author": "Geode-iOS Demo Team",
+      "version": "0.1.0-demo",
+      "category": "practice",
+      "description": "A sample journal concept for saving level notes and practice goals.",
+      "game_versions": [
+        "2.2"
+      ],
+      "compatibility": "unknown",
+      "project_url": "https://github.com/Zynox999/Geode-IOS",
+      "download_url": "",
+      "status": "demo",
+      "tags": [
+        "practice",
+        "journal"
+      ],
+      "updated_at": "2026-12-03"
+    }
+  ]
+}
