@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090b0d"><title>Mode Menu — Geode-iOS</title><link rel="stylesheet" href="assets/style.css">
+<style>
+.site-nav{width:min(100% - 32px,620px);margin:0 auto 18px;padding:calc(16px + env(safe-area-inset-top)) 0 14px;border-bottom:1px solid #252d32;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:11px;letter-spacing:.08em}
+.site-nav>a{font-weight:800;color:#f0f4f5;text-decoration:none}.site-nav>a span{color:#a6ef43}.site-nav div{display:flex;gap:14px;flex-wrap:wrap}.site-nav div a{color:#87939a;text-decoration:none}.site-nav div a:hover,.site-nav div a.current{color:#a6ef43}
+@media(max-width:540px){.site-nav{align-items:flex-start;flex-direction:column}}
+</style></head><body>
+<div class="site-nav"><a href="../../index.html">GEODE<span>-IOS</span></a><div><a href="../../index.html">Home</a><a href="../../catalog.html">Catalogue</a><a class="current" href="./">Mode Menu</a></div></div>
+<main class="app"><header class="topbar"><div class="brand"><span class="brand-mark">M</span><div><strong>MODE MENU</strong><small>iOS interface prototype</small></div></div><span class="version">v0.1.0</span></header>
+<section class="hero"><p class="eyebrow">GEODE-IOS / PROJECT 01</p><h1>Practice<br><span>tools.</span></h1><p class="sub">A clean control panel concept for local practice and interface testing.</p></section>
+<div class="notice"><span class="notice-dot"></span><p><strong>Prototype mode</strong><br>These switches only demonstrate the interface. They do not modify Geometry Dash or affect game results.</p></div>
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">01 / PRACTICE</p><h2>Game tools</h2></div><span class="count">04 ITEMS</span></div><div class="tool-list">
+<label class="tool"><span class="tool-icon">N</span><span class="tool-copy"><strong>Noclip</strong><small>Practice-only toggle concept</small></span><input type="checkbox" data-tool="noclip"><i class="switch"></i></label>
+<label class="tool"><span class="tool-icon">IC</span><span class="tool-copy"><strong>Instant Complete</strong><small>UI demonstration only</small></span><input type="checkbox" data-tool="instant"><i class="switch"></i></label>
+<label class="tool"><span class="tool-icon">HB</span><span class="tool-copy"><strong>Hitbox View</strong><small>Visualisation toggle concept</small></span><input type="checkbox" data-tool="hitbox"><i class="switch"></i></label>
+<label class="tool"><span class="tool-icon">SC</span><span class="tool-copy"><strong>Speed Control</strong><small>Local testing setting concept</small></span><input type="checkbox" data-tool="speed"><i class="switch"></i></label></div></section>
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">02 / DISPLAY</p><h2>Overlay</h2></div><span class="count">02 ITEMS</span></div><div class="tool-list">
+<label class="tool"><span class="tool-icon">FPS</span><span class="tool-copy"><strong>FPS Counter</strong><small>Show a sample performance counter</small></span><input type="checkbox" data-tool="fps" checked><i class="switch"></i></label>
+<label class="tool"><span class="tool-icon">UI</span><span class="tool-copy"><strong>Compact UI</strong><small>Reduce panel spacing</small></span><input type="checkbox" data-tool="compact"><i class="switch"></i></label></div></section>
+<section class="panel status-panel"><div><p class="eyebrow">LIVE PREVIEW</p><h2>Current settings</h2></div><div class="status-row"><span>Enabled options</span><strong id="enabled-count">1</strong></div><div class="status-row"><span>Prototype status</span><strong class="green">READY</strong></div><button id="reset" class="reset">Reset settings <span>↺</span></button></section>
+<footer><span><a href="../../index.html">← BACK TO GEODE-IOS</a></span><span>NOT A GAME MOD · UI DEMO</span></footer></main><script src="assets/app.js"></script></body></html>
