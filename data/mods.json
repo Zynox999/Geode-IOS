@@ -1,17 +1,66 @@
-
 {
-  "catalog_version": "1.0",
+  "catalog_version": "1.1",
   "game_version": "2.2",
   "mods": [
     {
-      "id": "example.mod",
-      "name": "Example Mod",
-      "author": "Example Author",
-      "version": "1.0.0",
-      "description": "Тестовая запись для каталога",
-      "supported_versions": ["2.2"],
+      "id": "mode-menu",
+      "name": "Mode Menu",
+      "author": "Geode-iOS Team",
+      "version": "0.1.0",
+      "category": "practice",
+      "description": "A planned practice menu for offline level testing. Ideas include Noclip, Instant Complete, hitbox display and checkpoint tools. Not implemented yet.",
+      "game_versions": [],
+      "compatibility": "unknown",
+      "project_url": "",
       "download_url": "",
-      "status": "demo"
+      "status": "planned",
+      "tags": ["practice", "noclip", "instant-complete", "offline"],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "icon-kit",
+      "name": "Icon Kit",
+      "author": "Geode-iOS Team",
+      "version": "0.1.0",
+      "category": "interface",
+      "description": "A planned icon collection and preview tool for trying additional player icon styles and organising a custom local profile. Not implemented yet.",
+      "game_versions": [],
+      "compatibility": "unknown",
+      "project_url": "",
+      "download_url": "",
+      "status": "planned",
+      "tags": ["icons", "customisation", "profile"],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "better-edit",
+      "name": "Better Edit",
+      "author": "Geode-iOS Team",
+      "version": "0.1.0",
+      "category": "utility",
+      "description": "A planned level-editor helper with ideas such as object search, alignment tools, reusable selections and faster editing workflows. Not implemented yet.",
+      "game_versions": [],
+      "compatibility": "unknown",
+      "project_url": "",
+      "download_url": "",
+      "status": "planned",
+      "tags": ["editor", "building", "tools"],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "texture-packs",
+      "name": "Texture Packs",
+      "author": "Geode-iOS Team",
+      "version": "0.1.0",
+      "category": "visual",
+      "description": "A planned collection of optional visual packs for changing the look of icons, blocks, effects and interface elements. Not implemented yet.",
+      "game_versions": [],
+      "compatibility": "unknown",
+      "project_url": "",
+      "download_url": "",
+      "status": "planned",
+      "tags": ["textures", "visual", "themes"],
+      "updated_at": "2026-12-04"
     }
   ]
 }

@@ -43,8 +43,8 @@ def main():
             return fail(f"{prefix}.category must be one of {sorted(CATEGORIES)}.")
         if mod["compatibility"] not in COMPAT:
             return fail(f"{prefix}.compatibility must be one of {sorted(COMPAT)}.")
-        if mod["status"] not in {"demo","listed"}:
-            return fail(f"{prefix}.status must be demo or listed.")
+        if mod["status"] not in {"demo","listed","planned"}:
+            return fail(f"{prefix}.status must be demo, listed, or planned.")
         if not isinstance(mod["game_versions"], list) or not all(isinstance(v,str) for v in mod["game_versions"]):
             return fail(f"{prefix}.game_versions must be an array of strings.")
         if not isinstance(mod["tags"], list) or not all(isinstance(v,str) for v in mod["tags"]):
@@ -55,8 +55,8 @@ def main():
                 parsed = urlparse(value)
                 if parsed.scheme != "https" or not parsed.netloc:
                     return fail(f"{prefix}.{field} must be blank or a valid HTTPS URL.")
-        if mod["status"] == "demo" and mod["download_url"]:
-            return fail(f"{prefix}: demo records must not have a download URL.")
+        if mod["status"] in {"demo","planned"} and mod["download_url"]:
+            return fail(f"{prefix}: demo and planned records must not have a download URL.")
     print(f"OK: validated {len(data['mods'])} catalogue entries.")
     return 0
 
